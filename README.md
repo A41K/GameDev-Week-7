@@ -5,4 +5,5 @@ and fixing errors (cause ts is jank 💀😭). The movements are A/D and Left/Ri
 counter aswell. With this I learnt a lot about JS and how tio efficiently use it. 
 
 Here's how the game looks
+
 <img width="581" height="853" alt="image" src="https://github.com/user-attachments/assets/817be431-5fe0-4811-8a21-38ecc35cbd7f" />
